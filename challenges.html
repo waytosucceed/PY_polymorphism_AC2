@@ -1,0 +1,346 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Challenges</title>
+    <link rel="stylesheet" href="styles1.css">
+    <!-- Optional: Font Awesome for Eye Icon -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <style>
+        main {
+            width: 90%;
+        }
+
+        /* Modal Styles */
+        .modal {
+            display: none;
+            position: fixed;
+            z-index: 1000;
+            padding-top: 60px;
+            left: 0;
+            top: 0;
+            width: 100%;
+            height: 100%;
+            overflow: auto;
+            background-color: rgba(0, 0, 0, 0.8);
+        }
+
+        .modal-content {
+            margin: auto;
+            display: block;
+            max-width: 80%;
+        }
+
+        .close {
+            position: absolute;
+            top: 30px;
+            right: 35px;
+            color: #ffffff;
+            font-size: 40px;
+            font-weight: bold;
+            cursor: pointer;
+        }
+
+        .close:hover {
+            color: #ff0000;
+        }
+
+        .eye-icon {
+            cursor: pointer;
+            font-size: 1.2rem;
+            margin-left: 10px;
+            color: #333;
+            display: none;
+            /* Hidden initially */
+        }
+
+        .eye-icon:hover {
+            color: #007BFF;
+        }
+    </style>
+</head>
+
+<body>
+    <header class="header">
+        <img src="./logo/Logo.png" alt="Logo" class="logo" />
+        <img src="./logo/header.png" alt="Header" class="header-image" />
+    </header>
+
+    <p style="text-align: center; font-size: 1.7rem; font-weight: bold; margin-bottom: 0;">
+        Challenges
+        👉🏽
+        <a href="https://colab.research.google.com/drive/1q7fbLbR3_do3a6pCPTgFYaY7Ec1ir69n?usp=sharing" target="_blank"
+            class="button">Open Template</a>
+    </p>
+
+    <main>
+        <section id="activity1">
+            <h2>Challenge Activity: Music Playlist and Movie List </h2>
+            <p style="font-size: 1.4rem; line-height: 2.5rem;">
+               In this activity, you will explore polymorphism by creating two classes, <b>MusicPlaylist</b> and <b>MovieList</b>. Both classes will have a method named <b>display()</b>, but each will display its items differently.
+
+            </p>
+
+            <div style="display: flex;">
+                <!-- <div style="width: 50%;">
+                    <button class="show-answer-btn" id="show-answer-btn2">Show Code</button>
+                    <img src="./images/Image_27.png" class="answer-img" id="answer-img2" alt="Student selection example"
+                        style="width: 50%; display: none;">
+                </div> -->
+                <!-- <div style="width: 50%;">
+                    <button class="show-answer-btn" id="show-answer-btn1">Output</button>
+                   // Eye icon to be shown only after Output is visible
+                    <i class="fas fa-eye eye-icon" id="eyeIcon" title="View Image"></i>
+                    <img src="./images/Image_41.gif" class="answer-img" id="answer-img1" alt="Student selection example"
+                        style="width: 100%; display: none;">
+                </div> -->
+            </div>
+
+
+
+            <p style="font-size: 1.4rem;">
+                <b style="color: blueviolet;">
+                   Step 1: Create the MusicPlaylist Class
+                </b>
+                <ul>
+                    <li>Create a class named <b>MusicPlaylist</b>.</li>
+                </ul>
+           
+            <div style="justify-content: center; display: flex; "> <img width="23%" src="./images/Image_41.png" alt="">
+            </div>
+            </p>
+
+            <p style="font-size: 1.4rem;">
+                <b style="color: blueviolet;">
+                    Step 2: Define the init() Method
+
+                </b>
+            <ul>
+                <li>Inside the class, define a method called <b>__init__()</b>.</li>
+                <li>
+                    This method will:
+                    <ul>
+                        <li>Take one parameter <b>songs</b> (a list of song names).</li>
+                        <li>Initialize the attribute <b>self.songs</b> with the list passed as <b>songs</b>.</li>
+                    </ul>
+                </li>
+
+
+            </ul>
+
+            <div style="justify-content: center; display: flex; "> <img width="28%" src="./images/Image_42.png" alt="">
+            </div>
+
+            </p>
+
+
+            <p style="font-size: 1.4rem;">
+                <b style="color: blueviolet;">
+                    Step 3: Create the display() Method
+                </b>
+            
+                <ul>
+                    <li>Define a method named <b>display()</b>.</li>
+                    <li>Inside this method:
+                        <ul>
+                            <li>Print <b>"Generating Music Playlist..."</b>.</li>
+                            <li>Use <b>enumerate()</b> to loop through self.songs.</li>
+                            <li>Print each song with its number using <b>i+1</b> to show positions.</li>
+                        </ul>
+                    </li>
+                </ul>
+                
+            
+            <div style="justify-content: center; display: flex; "> <img width="43%" src="./images/Image_43.png" alt="">
+            </div>
+            </p>
+
+
+
+            <p style="font-size: 1.4rem;">
+                <b style="color: blueviolet;">
+                    Step 4: Create the MovieList Class
+                </b>
+
+            <ul>
+               <li>Create a class named <b>MovieList</b>.</li>
+            </ul>
+            <div style="justify-content: center; display: flex; "> <img width="23%" src="./images/Image_44.png" alt="">
+            </div>
+
+            </p>
+
+
+            <p style="font-size: 1.4rem;">
+                <b style="color: blueviolet;">
+                    Step 5: Define the init() Method
+                </b>
+                <ul>
+                    <li>Inside the class, define a method called <b>__init__()</b>.</li>
+                    <li>
+                        This method will:
+                        <ul>
+                            <li>Take one parameter movies (a list of movie names).</li>
+                            <li>Initialize an attribute <b>self.movies</b> with the list passed as <b>movies</b>.</li>
+                        </ul>
+                    </li>
+                </ul>
+            <div style="justify-content: center; display: flex; "> <img width="40%" src="./images/Image_45.png" alt="">
+            </div>
+
+            </p>
+
+
+             <p style="font-size: 1.4rem;">
+                <b style="color: blueviolet;">
+                    Step 6: Create the display() Method
+                </b>
+
+            <ul>
+                <li>Define a method named <b>display()</b>.</li>
+                <li>
+                    Inside this method:
+                    <ul>
+                        <li>Print <b>"Generating Movie List..."</b>.</li>
+                        <li>Use <b>enumerate() </b> to loop through <b>self.movies</b>.</li>
+                        <li>Print each movie with its number using i+1 to show positions.</li>
+                    </ul>
+                </li>
+
+            </ul>
+            <div style="justify-content: center; display: flex; "> <img width="45%" src="./images/Image_46.png" alt="">
+            </div>
+
+            </p>
+
+            <p style="font-size: 1.4rem;">
+                <b style="color: blueviolet;">
+                    Step 7: Create Objects of the Classes
+                </b>
+
+            <ul>
+                <li>Create an object <b>playlist</b> of <b>MusicPlaylist</b> by passing a list of songs.</li>
+                <li>
+                    Create an object <b>movies</b> of <b>MovieList</b> by passing a list of movies
+                </li>
+
+            </ul>
+            <div style="justify-content: center; display: flex; "> <img width="60%" src="./images/Image_47.png" alt="">
+            </div>
+
+            </p>
+
+            <p style="font-size: 1.4rem;">
+                <b style="color: blueviolet;">
+                    Step 8: Call the display() Methods
+                </b>
+
+            <ul>
+                <li>Call playlist.display()</b>.</li>
+                <li>
+                    Call movies.display()
+                </li>
+
+            </ul>
+            <div style="justify-content: center; display: flex; "> <img width="30%" src="./images/Image_48.png" alt="">
+            </div>
+
+            </p>
+
+             
+
+
+
+            <br><br>
+        </section>
+    </main>
+
+    <button class="goback" onclick="window.location.href='index.html'">Go Back</button>
+    <br>
+
+    <!-- Modal HTML -->
+    <div id="imageModal" class="modal">
+        <span class="close" id="closeModal">&times;</span>
+        <img class="modal-content" id="modalImage">
+    </div>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', function () {
+            // Get elements safely
+            const showCodeBtn = document.getElementById('show-answer-btn2');
+            const codeImg = document.getElementById('answer-img2');
+
+            const showOutputBtn = document.getElementById('show-answer-btn1');
+            const outputImg = document.getElementById('answer-img1');
+            const eyeIcon = document.getElementById('eyeIcon');
+
+            const modal = document.getElementById('imageModal');
+            const modalImg = document.getElementById('modalImage');
+            const closeModal = document.getElementById('closeModal');
+
+            // Initialize display state
+            if (codeImg) codeImg.style.display = 'none';
+            if (outputImg) outputImg.style.display = 'none';
+            if (eyeIcon) eyeIcon.style.display = 'none';
+
+            // Show/Hide Code
+            if (showCodeBtn && codeImg) {
+                showCodeBtn.addEventListener('click', function () {
+                    if (codeImg.style.display === 'none' || codeImg.style.display === '') {
+                        codeImg.style.display = 'block';
+                        this.textContent = 'Hide Code';
+                    } else {
+                        codeImg.style.display = 'none';
+                        this.textContent = 'Show Code';
+                    }
+                });
+            }
+
+            // Show/Hide Output
+            if (showOutputBtn && outputImg && eyeIcon) {
+                showOutputBtn.addEventListener('click', function () {
+                    if (outputImg.style.display === 'none' || outputImg.style.display === '') {
+                        outputImg.style.display = 'block';
+                        eyeIcon.style.display = 'inline';
+                        this.textContent = 'Hide Output';
+                    } else {
+                        outputImg.style.display = 'none';
+                        eyeIcon.style.display = 'none';
+                        this.textContent = 'Output';
+                    }
+                });
+            }
+
+            // Eye Icon -> Show Modal
+            if (eyeIcon && modal && modalImg) {
+                eyeIcon.addEventListener('click', function () {
+                    modal.style.display = 'block';
+                    modalImg.src = './images/Image_41.gif'; // Update path if dynamic
+                });
+            }
+
+            // Close Modal Button
+            if (closeModal && modal) {
+                closeModal.addEventListener('click', function () {
+                    modal.style.display = 'none';
+                });
+            }
+
+            // Click outside modal to close
+            if (modal) {
+                window.addEventListener('click', function (e) {
+                    if (e.target === modal) {
+                        modal.style.display = 'none';
+                    }
+                });
+            }
+        });
+    </script>
+
+
+
+</body>
+
+</html>

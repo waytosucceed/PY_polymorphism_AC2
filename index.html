@@ -1,0 +1,353 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Python -Activities</title>
+    <link rel="icon" type="image/x-icon" href="Logo_last.png" />
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <style>
+        .output-image {
+            display: none;
+            margin-top: 20px;
+            width: 70%;
+            border: 2px solid #ccc;
+        }
+
+        #toggleBtn {
+            padding: 10px 20px;
+            font-size: 16px;
+            cursor: pointer;
+            margin-bottom: 20px;
+        }
+    </style>
+    <header class="header">
+        <img src="./logo/Logo.png" alt="Logo" class="logo" />
+        <img src="./logo/header.png" alt="Header" class="header-image" />
+    </header>
+
+    <!-- <p style="text-align: center; font-size: 1.7rem; font-weight: bold; margin-bottom: 0;">Mini Activity</p> -->
+    <p style="text-align: center; font-size: 1.7rem; font-weight: bold; margin-bottom: 0;">Activity
+        👉🏽<a href="https://colab.research.google.com/drive/10VgJtR2S7VbvaYQBHv6r-68MGxL_GDvE?usp=sharing" target="_blank"
+            class="button">Open Template</a>
+    </p>
+    <!-- <p style="text-align: center; font-size: 1.7rem; font-weight: bold; margin-bottom: 0;">Let's consider you are building a social media app for connecting people with similar hobbies. <br>A social media app requires you to store details of registered people.</p> -->
+    <main style="width: 90%;">
+        <section id="activity1">
+            <h2>Activity 1: Polymorphism in OOP</h2>
+            <!-- <p style="font-size: 1.4rem;">
+               Create a payment system where different payment methods (like Credit Card and PayPal) follow a common rule for processing payments. The abstract class will define the rule, while each payment method will provide its own implementation of how the payment is made.
+ 
+            </p> -->
+
+
+
+            <!-- <button id="toggleBtn" class="show-answer-btn ">Show Output</button>
+
+            <div id="imageContainer">
+                <img class="output-image" src="./images/Image_21.gif" alt="Output Image 1" />
+                <img class="output-image" src="./images/Image_22.gif" alt="Output Image 2" />
+            </div> -->
+
+
+            <!-- <ul style="font-size: 1.4rem;">
+                <li>Watches a folder live</li>
+                <li>Prints a message when a file is added, moved, deleted, or modified</li>
+            </ul> -->
+
+
+            <p style="font-size: 1.4rem;">
+                <b style="color: blueviolet;">
+                    Step 1: Create the ReportCard Class
+                </b>
+                <ul>
+                    <li>Create a class named <b>ReportCard</b>.</li>
+                </ul>
+            
+            <div style="justify-content: center; display: flex; "> <img width="20%" src="./images/Image_29.png" alt="">
+            </div>
+            </p>
+            <p>
+                <b style="color: blueviolet;">Step 2: Define the __init__() Method</b>
+                <ul>
+                    <li>Inside the class, define a method called <b>__init__()</b>.</li>
+                    <li>
+                        This method will:
+                        <ul>
+                            <li>Take one parameter <b>marks</b> (a dictionary with subject names as keys and marks as values).</li>
+                            <li>Initialize the attribute <b>self.marks</b> with the dictionary passed as <b>marks</b>.</li>
+                        </ul>
+                    </li>
+                </ul>
+                
+                <div style="justify-content: center; display: flex; "> <img width="30%" src="./images/Image_30.png" alt="">
+            </div>
+            </p>
+            <p>
+                <b style="color: blueviolet;">Step 3: Create the generate() Method</b>
+                <ul>
+                    <li>Define a method named generate().</li>
+                    <li>Inside this method:
+                        <ul>
+                            <li>Print <b>"Generating Report Card..."</b></li>
+                            <li>Calculate the total marks using <b>sum(self.marks.values())</b> and save it in a variable <b>total</b>.</li>
+                            <li>Calculate the average marks by dividing the <b>total</b> by the number of subjects (<b>len(self.marks)</b>) and save it in a variable <b>average</b>.</li>
+                            <li>Determine the grade using a conditional expression:
+<br><b>grade = "A" if average >= 90 else "B" if average >= 75 else "C"</b>
+</li>
+                            <li>Print the average using a format specifier to show 2 decimal places</li>
+                            <li>Print grade</li>
+                        </ul>
+                    </li>
+                </ul>
+                <div style="justify-content: center; display: flex; "> <img width="50%" src="./images/Image_31.png" alt="">
+            </div>
+            </p>
+            <p>
+                <b style="color: blueviolet;">Step 4: Create the DailyPlanner Class</b>
+                <ul>
+                    <li>Create a class named <b>DailyPlanner</b>.</li>
+                </ul>
+                <div style="justify-content: center; display: flex; "> <img width="25%" src="./images/Image_32.png" alt="">
+            </div>
+            </p>
+            <p>
+                <b style="color: blueviolet;">Step 5: Define the __init__() Method</b>
+                <ul>
+                    <li>Inside the class, define a method called <b>__init__()</b>.</li>
+                    <li>
+                        This method will:
+                        <ul>
+                            <li>Take one parameter <b>tasks</b> (a list of daily activities).</li>
+                            <li>Initialize an attribute <b>self.tasks</b> with the list passed as <b>tasks</b>.</li>
+                        </ul>
+                    </li>
+                </ul>
+                <div style="justify-content: center; display: flex; "> <img width="35%" src="./images/Image_33.png" alt="">
+            </div>
+            </p>
+            <p>
+                <b style="color: blueviolet;">Step 6: Create the generate() Method</b>
+                <ul>
+                    <li>Define a method named <b>generate()</b>.</li>
+                    <li>
+                        Inside this method:
+                        <ul>
+                            <li>Print <b>"Generating Daily Planner..."</b>.</li>
+                            <li>Use <b>enumerate()</b> to loop through <b>self.tasks</b>.</li>
+                            <li>Print each <b>task</b> with its <b>number</b>.</li>
+                        </ul>
+                    </li>
+                    </ul>
+                <div style="justify-content: center; display: flex; "> <img width="45%" src="./images/Image_34.png" alt="">
+            </div>
+            </p>
+            <p>
+                <b style="color: blueviolet;">Step 7: Create Objects of the Classes</b>
+                <ul>
+                    <li>Create an object <b>report</b> of <b>ReportCard</b> by passing a dictionary of marks.</li>
+                    <li>Create an object <b>planner</b> of <b>DailyPlanner</b> by passing a list of tasks.</li>
+                    
+                </ul>
+                <div style="justify-content: center; display: flex; "> <img width="60%" src="./images/Image_35.png" alt="">
+            </div>
+            </p>
+            <p>
+                <b style="color: blueviolet;">Step 8: Call the generate() Methods</b>
+                <ul>
+                    <li>Call <b>report.generate()</b> </li>
+                    <li>Call <b>planner.generate()</b> </li>
+                    
+                </ul>
+                <div style="justify-content: center; display: flex; "> <img width="30%" src="./images/Image_36.png" alt="">
+            </div>
+            </p>
+            
+
+
+
+            
+            
+
+            <br><br>
+
+        </section>
+
+        <section id="activity2">
+            <h2>Activity 2: Polymorphism Beyond Classes</h2>
+            <!-- <p style="font-size: 1.4rem;">
+               Create a payment system where different payment methods (like Credit Card and PayPal) follow a common rule for processing payments. The abstract class will define the rule, while each payment method will provide its own implementation of how the payment is made.
+ 
+            </p> -->
+
+
+
+            <!-- <button id="toggleBtn" class="show-answer-btn ">Show Output</button>
+
+            <div id="imageContainer">
+                <img class="output-image" src="./images/Image_21.gif" alt="Output Image 1" />
+                <img class="output-image" src="./images/Image_22.gif" alt="Output Image 2" />
+            </div> -->
+
+
+            <!-- <ul style="font-size: 1.4rem;">
+                <li>Watches a folder live</li>
+                <li>Prints a message when a file is added, moved, deleted, or modified</li>
+            </ul> -->
+
+
+            <p style="font-size: 1.4rem;">
+                <b style="color: blueviolet;">
+                    Task 1: Unique Characters in a Sentence
+                </b>
+               <br> In the sentence "Polymorphism makes programming flexible", use <b>set()</b> to find all unique characters and <b>len()</b> to calculate how many unique characters are there. Print the <b>result</b>.
+            
+            <div style="justify-content: center; display: flex; "> <img width="45%" src="./images/Image_37.png" alt="">
+            </div>
+            </p>
+            <p>
+                <b style="color: blueviolet;">Task 2: Shopping Cart with +</b>
+                <br>Combine the two lists of shopping items into a single shopping list using + and print the final list
+                
+                <div style="justify-content: center; display: flex; "> <img width="45%" src="./images/Image_38.png" alt="">
+            </div>
+            </p>
+            <p>
+                <b style="color: blueviolet;">Task 3: Repeat Menu Items with *</b>
+                <br>You have a menu of dishes: ["pizza", "burger", "pasta"]. Create a repeated menu three times in a row using * and print the result.
+                <div style="justify-content: center; display: flex; "> <img width="55%" src="./images/Image_39.png" alt="">
+            </div>
+            </p>
+            <p>
+                <b style="color: blueviolet;">Task 4: Repeat a Welcome Message</b>
+                <br>Use the * operator to print the message "Welcome! " five times in a single line.
+                <div style="justify-content: center; display: flex; "> <img width="40%" src="./images/Image_40.png" alt="">
+            </div>
+            </p>
+            
+            
+
+
+
+            
+            
+
+            <br><br>
+
+        </section>
+    </main>
+
+
+
+
+    <br>
+
+    <button class="challenge-btn" onclick="window.location.href='challenges.html'">Challenges</button>
+    <br> <br>
+    <script>
+        //  const toggleBtn = document.getElementById('toggleBtn');
+        //     const outputImage = document.getElementById('outputImage');
+
+        //     toggleBtn.addEventListener('click', () => {
+        //         const isVisible = outputImage.style.display === 'block';
+        //         outputImage.style.display = isVisible ? 'none' : 'block';
+        //         toggleBtn.textContent = isVisible ? 'Show Output' : 'Hide Output';
+        //     });
+
+
+        const toggleBtn = document.getElementById('toggleBtn');
+        const images = document.querySelectorAll('.output-image');
+
+        toggleBtn.addEventListener('click', () => {
+            const isVisible = images[0].style.display === 'block';
+
+            images.forEach(img => {
+                img.style.display = isVisible ? 'none' : 'block';
+            });
+
+            toggleBtn.textContent = isVisible ? 'Show Output' : 'Hide Output';
+        });
+
+
+        document.getElementById('show-answer-btn1').addEventListener('click', function () {
+            var img1 = document.getElementById('answer-img1');
+            var img3 = document.getElementById('answer-img2');
+
+            if (img1.style.display === 'none' || img1.style.display === '') {
+                img1.style.display = 'block';
+                img3.style.display = 'block'; // Show answer-img3 as well
+                this.textContent = 'Hide Answer';
+            } else {
+                img1.style.display = 'none';
+                img3.style.display = 'none'; // Hide answer-img3 as well
+                this.textContent = 'Show Answer';
+            }
+        });
+        // document.addEventListener('DOMContentLoaded', function () {
+        //     for (let i = 1; i <= 1; i++) {
+        //         const showAnswerBtn = document.getElementById('show-answer-btn' + i);
+        //         const img = document.getElementById('answer-img' + i);
+
+        //         // Create the container div
+        //         const container = document.createElement('div');
+        //         container.classList.add('image-container');
+        //         img.parentNode.insertBefore(container, img);
+        //         container.appendChild(img);
+
+        //         // Create the full-screen icon
+        //         const icon = document.createElement('span');
+        //         icon.classList.add('fullscreen-icon');
+        //         icon.innerHTML = '⛶';
+        //         icon.style.color = 'white'; 
+        //         icon.style.display = 'none'; // Initially hide the icon
+        //         container.appendChild(icon);
+
+        //         // Event listener to show/hide image and icon
+        //         showAnswerBtn.addEventListener('click', function() {
+        //             if (img.style.display === 'none' || img.style.display === '') {
+        //                 img.style.display = 'block';
+        //                 icon.style.display = 'block'; // Show the icon when the image is displayed
+        //                 this.textContent = 'Hide Code';
+        //             } else {
+        //                 img.style.display = 'none';
+        //                 icon.style.display = 'none'; // Hide the icon when the image is hidden
+        //                 this.textContent = 'Show Code';
+        //             }
+        //         });
+
+        //         // Add full-screen functionality
+        //         icon.addEventListener('click', function () {
+        //             openFullscreen(img.src);
+        //         });
+
+        //         img.style.display = 'none'; // Initially hide the image
+        //     }
+        // });
+
+
+        // function openFullscreen(imageSrc) {
+        //     let fullScreenWindow = window.open("");
+        //     fullScreenWindow.document.write(`<img src="${imageSrc}" style="width: 100%; height: auro;">`);
+        //     fullScreenWindow.document.body.style.margin = "0";
+        //     fullScreenWindow.document.body.style.overflow = "hidden";
+        // }
+        function openFullscreen(imageSrc) {
+            let fullScreenWindow = window.open("");
+            fullScreenWindow.document.write(`
+        <img src="${imageSrc}" style="display: block; max-width: 100%; max-height: 100vh; margin: auto;">
+    `);
+            fullScreenWindow.document.body.style.margin = "0";
+        }
+
+
+
+    </script>
+
+
+</body>
+
+</html>
